@@ -13,13 +13,24 @@ If you are using the freeware release you can use something like [7-Zip](https:/
 | allied/main.mix   | Allied disc: `MAIN.MIX`
 | soviet/main.mix   | Soviet disc: `MAIN.MIX`
 
-Counterstrike
--------------
-TBD. This is a bit more complicated because some of the MIX files are within an RTPatch binary diff.
+Counterstrike expansion
+-----------------------
+This is a bit more complicated because some of the MIX files are within an RTPatch binary diff.
 
-Aftermath
----------
-TBD. This is a bit more complicated because some of the MIX files are within an RTPatch binary diff.
+| File                   | Source
+| ---------------------- | -----------------------------------------------------|
+| expand.mix             | Counterstrike disc, inside `SETUP/INSTALL/CSTRIKE.RTP`
+| counterstrike/main.mix | Counterstrike disc: `MAIN.MIX`
+
+Aftermath expansion
+-------------------
+This is a bit more complicated because some of the MIX files are within an RTPatch binary diff.
+
+| File               | Source
+| ------------------ | -----------------------------------------------|
+| expand2.mix        | Aftermath disc, inside `SETUP/INSTALL/PATCH.RTP`
+| hires1.mix         | Aftermath disc, inside `SETUP/INSTALL/PATCH.RTP`
+| aftermath/main.mix | Aftermath disc: `MAIN.MIX`
 
 Demo
 ----
