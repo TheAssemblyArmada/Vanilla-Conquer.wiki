@@ -13,6 +13,13 @@ If you are using the freeware release you can use something like [7-Zip](https:/
 | allied/main.mix   | Allied disc root directory: `MAIN.MIX`
 | soviet/main.mix   | Soviet disc root directory: `MAIN.MIX`
 
+Counterstrike
+-------------
+TBD. This is a bit more complicated because some of the MIX files are within an RTPatch binary diff.
+
+Aftermath
+---------
+TBD. This is a bit more complicated because some of the MIX files are within an RTPatch binary diff.
 
 Demo
 ----
