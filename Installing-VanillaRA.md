@@ -10,8 +10,8 @@ If you are using the freeware release you can use something like [7-Zip](https:/
 | File              | Source
 | ----------------- | ---------------------------------------------|
 | redalert.mix      | Allied or Soviet disc: `INSTALL/REDALERT.mix`
-| allied/main.mix   | Allied disc root directory: `MAIN.MIX`
-| soviet/main.mix   | Soviet disc root directory: `MAIN.MIX`
+| allied/main.mix   | Allied disc: `MAIN.MIX`
+| soviet/main.mix   | Soviet disc: `MAIN.MIX`
 
 Counterstrike
 -------------
