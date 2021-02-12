@@ -7,6 +7,10 @@ This could include technical information such as file formats, as well as more g
 
 [[Compiling Vanilla-Conquer]]
 
+### Installing
+
+[[Installing VanillaRA]]
+
 ### Contributing
 
 [[Set Up Github Forks]]  
