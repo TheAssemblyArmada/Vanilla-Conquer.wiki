@@ -4,6 +4,15 @@ The paths in the first column are relative to the root directory of your Vanilla
 
 You do not need any of the patches (1.07, 1.08 or 3.03) as they contain no new data that are needed to play VanillaRA.
 
+Demo
+----
+Red Alert demo comes in a zip archive and the required files can be extracted from it directly.
+
+| File              | Source
+| ----------------- | ---------------------------------------------|
+| redalert.mix      | ra95demo.zip: `ra95demo/INSTALL/REDALERT.MIX`
+| main.mix          | ra95demo.zip: `ra95demo/INSTALL/MAIN.MIX`
+
 Retail
 ------
 If you have physical retail CDs you can copy the files directly from them when the CD is mounted.
@@ -71,12 +80,3 @@ To create a VanillaRA installation, locate your Steam Library directory and insi
 | expand2.mix            | `CnCRemastered/Data/CNCDATA/RED_ALERT/AFTERMATH/EXPAND2.MIX`
 | hires1.mix             | `CnCRemastered/Data/CNCDATA/RED_ALERT/AFTERMATH/HIRES1.MIX`
 | aftermath/main.mix     | `CnCRemastered/Data/CNCDATA/RED_ALERT/AFTERMATH/MAIN.MIX`
-
-Demo
-----
-Red Alert demo comes in a zip archive and the required files can be extracted from it directly.
-
-| File              | Source
-| ----------------- | ---------------------------------------------|
-| redalert.mix      | ra95demo.zip: `ra95demo/INSTALL/REDALERT.MIX`
-| main.mix          | ra95demo.zip: `ra95demo/INSTALL/MAIN.MIX`
