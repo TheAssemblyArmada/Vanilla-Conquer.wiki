@@ -6,7 +6,7 @@ You do not need any of the patches (1.07, 1.08 or 3.03) as they contain no new d
 
 Demo
 ----
-Red Alert demo comes in a zip archive and the required files can be extracted from it directly.
+The [Red Alert demo](https://www.moddb.com/games/cc-red-alert/downloads/command-conquer-red-alert-demo) comes in a zip archive and the required files can be extracted from it directly.
 
 | File              | Source
 | ----------------- | ---------------------------------------------|
