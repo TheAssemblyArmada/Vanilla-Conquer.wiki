@@ -32,6 +32,24 @@ This is a bit more complicated because some of the MIX files are within an RTPat
 | hires1.mix         | Aftermath disc, inside `SETUP/INSTALL/PATCH.RTP`
 | aftermath/main.mix | Aftermath disc: `MAIN.MIX`
 
+
+The First Decade DVD (TFD)
+--------------------------
+This collection includes retail and both expansions and have been repacked to work with the original executables.
+To get the data files you need [unshield](https://github.com/twogood/unshield) or equivalent program and extract the files from the multipart archive `data1.cab`.
+
+| File              | Source
+| ----------------- | ----------------------------------|
+| redalert.mix      | data1.cab: `Red Alert/REDALERT.MIX`
+| main.mix          | data1.cab: `Red Alert/MAIN.MIX`
+| expand.mix        | data1.cab: `Red Alert/EXPAND.MIX`
+| expand2.mix       | data1.cab: `Red Alert/EXPAND2.MIX`
+| hires1.mix        | data1.cab: `Red Alert/HIRES1.MIX`
+
+The Ultimate Collection (TUC)
+-----------------------------
+TBD. IIRC they are laid out exactly as in TFD but as it's an Origin download you can just copy the mix files from the install directory.
+
 Demo
 ----
 Red Alert demo comes in a zip archive and the required files can be extracted from it directly.
