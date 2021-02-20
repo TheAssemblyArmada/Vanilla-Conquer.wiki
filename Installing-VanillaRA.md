@@ -2,6 +2,8 @@ For best results, create a new empty directory to install VanillaRA into. Copy t
 
 The paths in the first column are relative to the root directory of your VanillaRA executable. Filename casing doesn't matter on case sensitive filesystems.
 
+You do not need any of the patches (1.07, 1.08 or 3.03) as they contain no new data that are needed to play VanillaRA.
+
 Retail
 ------
 If you have physical retail CDs you can copy the files directly from them when the CD is mounted.
@@ -49,6 +51,26 @@ To get the data files you need [unshield](https://github.com/twogood/unshield) o
 The Ultimate Collection (TUC)
 -----------------------------
 TBD. IIRC they are laid out exactly as in TFD but as it's an Origin download you can just copy the mix files from the install directory.
+
+Remastered Collection
+---------------------
+The latest collection comes from Steam and is a bit of a mixed bag for playing VanillaRA.
+The whole Soviet CD is missing with the movies so the Soviet campaign runs without cutscenes.
+
+We highly recommend **not** using this data set if you want to play the full retail campaign. However since this is the easiest fully legal way to get the expansions their data may be used along with the original retail discs.
+
+To create a VanillaRA installation, locate your Steam Library directory and inside `common` the following path should contain Red Alert data: `CnCRemastered/Data/CNCDATA/RED_ALERT`
+
+| File                   | Source
+| ---------------------- | -----------------------------------------------------------------------------------------------|
+| redalert.mix           | `CnCRemastered/Data/CNCDATA/RED_ALERT/CD1/REDALERT.MIX`
+| allied/main.mix        | `CnCRemastered/Data/CNCDATA/RED_ALERT/CD1/MAIN.MIX`
+| soviet/main.mix        | `CnCRemastered/Data/CNCDATA/RED_ALERT/CD1/MAIN.MIX` (Note: this is **not** the real Soviet disc)
+| expand.mix             | `CnCRemastered/Data/CNCDATA/RED_ALERT/COUNTERSTRIKE/EXPAND.MIX`
+| counterstrike/main.mix | `CnCRemastered/Data/CNCDATA/RED_ALERT/COUNTERSTRIKE/MAIN.MIX`
+| expand2.mix            | `CnCRemastered/Data/CNCDATA/RED_ALERT/AFTERMATH/EXPAND2.MIX`
+| hires1.mix             | `CnCRemastered/Data/CNCDATA/RED_ALERT/AFTERMATH/HIRES1.MIX`
+| aftermath/main.mix     | `CnCRemastered/Data/CNCDATA/RED_ALERT/AFTERMATH/MAIN.MIX`
 
 Demo
 ----
