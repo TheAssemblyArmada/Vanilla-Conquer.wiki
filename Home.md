@@ -9,6 +9,7 @@ This could include technical information such as file formats, as well as more g
 
 ### Installing
 
+[[Installing VanillaTD]]
 [[Installing VanillaRA]]
 
 ### Contributing
