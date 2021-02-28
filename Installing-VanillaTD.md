@@ -31,3 +31,7 @@ You also need a tool to extract files from SETUP.Z. It's an InstallShield archiv
 | nod/general.mix   | NOD disc: `GENERAL.MIX`
 | nod/movies.mix    | NOD disc: `MOVIES.MIX`
 | nod/scores.mix    | NOD disc: `SCORES.MIX`
+
+Covert Operations
+-----------------
+TBD
