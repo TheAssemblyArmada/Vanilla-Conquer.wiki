@@ -80,3 +80,28 @@ To create a VanillaRA installation, locate your Steam Library directory and insi
 | expand2.mix            | `CnCRemastered/Data/CNCDATA/RED_ALERT/AFTERMATH/EXPAND2.MIX`
 | hires1.mix             | `CnCRemastered/Data/CNCDATA/RED_ALERT/AFTERMATH/HIRES1.MIX`
 | aftermath/main.mix     | `CnCRemastered/Data/CNCDATA/RED_ALERT/AFTERMATH/MAIN.MIX`
+
+Final Directory Structure
+-------------------------
+
+Your final directory structure for a portable install should look like the following. If you ommit redalert.ini (which can be empty), then writable data will go to C:\Users\username\AppData\Roaming\Vanilla-Conquer\vanillara on Windows and a redalert.ini file will be generated there on first run. WESTWOOD/REDALERT is where the original installer installed data to.
+
+```
+WESTWOOD/  
+├─ REDALERT/
+│  ├─ aftermath/
+│  │  ├─ MAIN.MIX
+│  ├─ allied/
+│  │  ├─ MAIN.MIX
+│  ├─ counterstrike/
+│  │  ├─ MAIN.MIX
+│  ├─ soviet/
+│  │  ├─ MAIN.MIX
+│  ├─ EXPAND.MIX
+│  ├─ EXPAND2.MIX
+│  ├─ HIRES1.MIX
+│  ├─ LORES1.MIX
+│  ├─ redalert.ini
+│  ├─ REDALERT.MIX
+│  ├─ vanillara.exe
+```
