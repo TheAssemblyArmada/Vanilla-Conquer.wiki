@@ -11,6 +11,8 @@ If you are using the freeware release you can use something like [7-Zip](https:/
 
 You also need a tool to extract files from SETUP.Z. It's an InstallShield archive.
 
+NOTE: You must use the CCLOCAL.MIX from the SETUP.Z archive and not any that you find loose in the INSTALL folder. Some discs were released including the freeware disc images that contain a German version of CCLOCAL.MIX which will lead to all kinds of confusion if you were not expecting your installation to be that language.
+
 | File              | Source
 | ----------------- | ---------------------------------------------|
 | conquer.mix       | GDI or NOD disc: `CONQUER.MIX`
@@ -49,7 +51,7 @@ If you have physical retail CDs you can copy all of the files directly from them
 Final Directory Structure
 -------------------------
 
-Your final directory structure for a portable install should look like the following. If you ommit conquer.ini (which can be empty), then writable data will go to C:\Users\username\AppData\Roaming\Vanilla-Conquer\vanillatd on Windows and a conquer.ini file will be generated there on first run.
+Your final directory structure for a portable install should look like the following. If you ommit conquer.ini (which can be empty), then writable data will go to C:\Users\username\AppData\Roaming\Vanilla-Conquer\vanillatd on Windows and a conquer.ini file will be generated there on first run. WESTWOOD/C&C95 is the path the original installer uses.
 
 ```
 WESTWOOD/  
