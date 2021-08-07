@@ -4,6 +4,20 @@ The paths in the first column are relative to the root directory of your Vanilla
 
 We currently do not support the unofficial v1.06c patch by Nyerguds.
 
+Demo
+----
+The [Command & Conquer demo](https://cnc.fandom.com/wiki/Command_%26_Conquer_demo) comes in two zip archives ([cc1demo1.zip](https://www.moddb.com/games/cc-gold/downloads/command-conquer-dos-demo-part-1) + [cc1demo2.zip](https://www.moddb.com/games/cc-gold/downloads/command-conquer-dos-demo-part-2)) and the required files can be extracted from them directly.
+
+It only contains low resolution assets which means "DOS mode" is enforced by Vanilla Conquer. The three demo missions and movies work like with the original demo executable. Skirmish is available but has no playable maps.
+
+| File       | Source
+| ---------- | --------------------------|
+| demo.mix   | cc1demo1.zip: `DEMO.MIX`
+| demol.mix  | cc1demo1.zip: `DEMOL.MIX`
+| sounds.mix | cc1demo1.zip: `SOUNDS.MIX`
+| speech.mix | cc1demo1.zip: `SPEECH.MIX`
+| demom.mix  | cc1demo2.zip: `DEMOM.MIX`
+
 Retail
 ------
 If you have physical retail CDs you can copy some of the files directly from them when the CD is mounted.
@@ -33,6 +47,18 @@ NOTE: You must use the CCLOCAL.MIX from the SETUP.Z archive and not any that you
 | nod/general.mix   | NOD disc: `GENERAL.MIX`
 | nod/movies.mix    | NOD disc: `MOVIES.MIX`
 | nod/scores.mix    | NOD disc: `SCORES.MIX`
+
+### Patching C&C95 Gold with Demo for DOS mode
+The Windows-only release of C&C95 which is also called "Gold" is the most popular release available. It's also the one that was released as freeware by EA. However, this version does not contain the required assets for DOS mode to work.
+
+If you want to quickly patch it to play in DOS mode, you can use the table below with the **Demo** version to replace some MIX files:
+
+| File              | Demo file
+| ----------------- | ----------|
+| conquer.mix       | demo.mix
+| local.mix         | demol.mix
+
+Note that you are _replacing_ the existing conquer.mix with the one from the demo so make a copy of it first.
 
 Covert Operations
 -----------------
