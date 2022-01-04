@@ -38,6 +38,7 @@ NOTE: You must use the CCLOCAL.MIX from the SETUP.Z archive and not any that you
 | transit.mix       | GDI or NOD disc, within: `INSTALL/SETUP.Z`
 | speech.mix        | GDI or NOD disc, within: `INSTALL/SETUP.Z`
 | update.mix        | GDI or NOD disc, within: `INSTALL/SETUP.Z`
+| updatec.mix       | GDI or NOD disc, within: `INSTALL/SETUP.Z`
 | deseicnh.mix      | GDI or NOD disc, within: `INSTALL/SETUP.Z`
 | tempicnh.mix      | GDI or NOD disc, within: `INSTALL/SETUP.Z`
 | winticnh.mix      | GDI or NOD disc, within: `INSTALL/SETUP.Z`
