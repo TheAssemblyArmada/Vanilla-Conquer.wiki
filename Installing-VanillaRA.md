@@ -2,6 +2,8 @@ For best results, create a new empty directory to install VanillaRA into. Copy t
 
 The paths in the first column are relative to the root directory of your VanillaRA executable. Filename casing doesn't matter on case sensitive filesystems.
 
+On macOS when using the provided App bundle you should instead use /Users/username/Library/Application Support/Vanilla-Conquer/vanillara for your data.
+
 You do not need any of the patches (1.07, 1.08 or 3.03) as they contain no new data that are needed to play VanillaRA. However the 3.03 patch contains the same data as the RTPatch files for Counterstrike and Aftermath in an easier to extract form.
 
 Demo
