@@ -2,6 +2,8 @@ For best results, create a new empty directory to install VanillaTD into. Copy t
 
 The paths in the first column are relative to the root directory of your VanillaTD executable. Filename casing doesn't matter on case sensitive filesystems.
 
+On macOS when using the provided App bundle you should instead use /Users/username/Library/Application Support/Vanilla-Conquer/vanillatd for your data.
+
 We currently do not support the unofficial v1.06c patch by Nyerguds.
 
 Demo
